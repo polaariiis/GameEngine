@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Sandbox", "Sandbox\Sandbox.vcxproj", "{16096E23-DEA6-4636-AD35-00960123C9DB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GameEngine", "GameEngine\GameEngine.vcxproj", "{7892D348-4484-40F3-B96C-1806ECE6E8A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7892D348-4484-40F3-B96C-1806ECE6E8A2}.Debug|x64.ActiveCfg = Debug|x64
+		{7892D348-4484-40F3-B96C-1806ECE6E8A2}.Debug|x64.Build.0 = Debug|x64
+		{7892D348-4484-40F3-B96C-1806ECE6E8A2}.Release|x64.ActiveCfg = Release|x64
+		{7892D348-4484-40F3-B96C-1806ECE6E8A2}.Release|x64.Build.0 = Release|x64
+		{16096E23-DEA6-4636-AD35-00960123C9DB}.Debug|x64.ActiveCfg = Debug|x64
+		{16096E23-DEA6-4636-AD35-00960123C9DB}.Debug|x64.Build.0 = Debug|x64
+		{16096E23-DEA6-4636-AD35-00960123C9DB}.Release|x64.ActiveCfg = Release|x64
+		{16096E23-DEA6-4636-AD35-00960123C9DB}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8510F18D-02EB-4059-9C48-A1A8CA9F8622}
+	EndGlobalSection
+EndGlobal
